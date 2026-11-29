@@ -28,8 +28,8 @@ HyperOS 锁屏页面外观的独立 LSPosed 模块：锁屏时钟、息屏时钟
 ## 构建
 
 ```bash
-./gradlew :assembleDebug      # 调试包
-./gradlew :assembleRelease    # 发布包（可选 signing.local.properties 或 Gradle 属性签名）
+./gradlew assembleDebug      # 调试包
+./gradlew assembleRelease    # 发布包（可选 signing.local.properties 或 Gradle 属性签名）
 ```
 
 需要 JDK 17+ 与 Android SDK（compileSdk 37）。签名参数与目录约定：
